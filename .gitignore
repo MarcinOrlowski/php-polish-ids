@@ -1,0 +1,15 @@
+# IDE
+/.idea
+/.vscode
+
+# TMP files
+*.bak
+*~
+*.swp
+*.kate-swp
+*.tmp
+
+.viminfo
+
+/.phpunit.cache
+/vendor/
